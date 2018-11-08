@@ -47,11 +47,11 @@ techniques 控制着每遍渲染过程中的 GL 管线状态, 使用的 shader, 
 * 如果 pass 数也相同, 取第一个 pass 使用的 shader 的 key 排序 (key 的生成参考 [program-lib](https://github.com/cocos-creator/engine/blob/3d/cocos/renderer/core/program-lib.js))
 
 ### Pass 中可配置的 GL 参数及默认值
-见 [完整列表](https://github.com/cocos-creator/3d-tasks/wiki/Effect-Pass-GL-Parameter-List).
+见 [完整列表](https://github.com/YunHsiao/engine/wiki/Effect-Pass-GL-Parameter-List).
 
 ### 关于 Properties
 properties 存储着这个 Effect 在 Inspector 面板上需要显示出来的, 可供直接配置的 uniform 属性.<br>
-这个列表可以是所有用到的 shader 中出现的 uniform 的一个子集, 未指定的 uniform 和 define 将由引擎在运行时[根据数据类型给予默认初值](https://github.com/cocos-creator/3d-tasks/wiki/Shader-Uniform-Default-Value).<br>
+这个列表可以是所有用到的 shader 中出现的 uniform 的一个子集, 未指定的 uniform 和 define 将由引擎在运行时[根据数据类型给予默认初值](https://github.com/YunHsiao/engine/wiki/Shader-Parameters-Default-Value).<br>
 同样地, 参数与引擎默认行为相符的字段可以省掉. 如在上面的 unlit 示例中, `type` 和 `value` 字段在合适的地方都被省略掉了.<sup>[1](#footnote-1)</sup><br>
 
 引擎会自动从 shader 中读取 uniform 的类型等相关信息. <br>
